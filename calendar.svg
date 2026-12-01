@@ -380,6 +380,7 @@
 <rect x="742" y="148" width="11" height="11" rx="2" fill="#c4b5fd"/>
 <rect x="756" y="64" width="11" height="11" rx="2" fill="#8b5cf6"/>
 <rect x="756" y="78" width="11" height="11" rx="2" fill="#1c1830"/>
+<rect x="756" y="92" width="11" height="11" rx="2" fill="#1c1830"/>
 <text x="649" y="185" class="m" text-anchor="end">Menos</text>
 <rect x="657" y="176" width="11" height="11" rx="2" fill="#1c1830"/>
 <rect x="671" y="176" width="11" height="11" rx="2" fill="#4c1d95"/>
