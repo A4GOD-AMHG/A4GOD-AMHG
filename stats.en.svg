@@ -3,33 +3,33 @@
 <rect x="0.5" y="0.5" width="839" height="229" rx="14" fill="url(#g)" stroke="#3b2a63"/>
 <style>text{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}.n{font-size:30px;font-weight:700;fill:#ffffff}.l{font-size:13px;fill:#ddd6fe}.t{font-size:12px;fill:#ddd6fe;letter-spacing:2px}.s{font-size:12px;fill:#e5e7eb}</style>
 <text x="28" y="36" class="t">GITHUB · PUBLIC + PRIVATE WORK</text>
-<text x="28" y="84" class="n">6,170</text>
+<text x="28" y="84" class="n">6,226</text>
 <text x="28" y="106" class="l">contributions</text>
-<text x="224" y="84" class="n">4,146</text>
+<text x="224" y="84" class="n">4,202</text>
 <text x="224" y="106" class="l">in 2026</text>
 <text x="420" y="84" class="n">114</text>
 <text x="420" y="106" class="l">repositories · 79 private</text>
-<text x="616" y="84" class="n">352</text>
+<text x="616" y="84" class="n">353</text>
 <text x="616" y="106" class="l">pull requests</text>
 <clipPath id="c"><rect x="28" y="134" width="784" height="10" rx="5"/></clipPath><g clip-path="url(#c)">
-<rect x="28.0" y="134" width="202.9" height="10" fill="#00ADD8"/>
-<rect x="230.4" y="134" width="173.3" height="10" fill="#3178c6"/>
-<rect x="403.2" y="134" width="168.6" height="10" fill="#00B4AB"/>
-<rect x="571.3" y="134" width="114.5" height="10" fill="#41b883"/>
-<rect x="685.3" y="134" width="98.0" height="10" fill="#4F5D95"/>
-<rect x="782.8" y="134" width="29.7" height="10" fill="#f1e05a"/>
+<rect x="28.0" y="134" width="203.8" height="10" fill="#00ADD8"/>
+<rect x="231.3" y="134" width="172.0" height="10" fill="#3178c6"/>
+<rect x="402.9" y="134" width="169.9" height="10" fill="#00B4AB"/>
+<rect x="572.3" y="134" width="114.5" height="10" fill="#41b883"/>
+<rect x="686.3" y="134" width="97.3" height="10" fill="#4F5D95"/>
+<rect x="783.0" y="134" width="29.5" height="10" fill="#f1e05a"/>
 </g>
 <circle cx="33" cy="170" r="5" fill="#00ADD8"/>
 <text x="43" y="174" class="s">Go 26%</text>
 <circle cx="103" cy="170" r="5" fill="#3178c6"/>
 <text x="113" y="174" class="s">TypeScript 22%</text>
 <circle cx="233" cy="170" r="5" fill="#00B4AB"/>
-<text x="243" y="174" class="s">Dart 21%</text>
+<text x="243" y="174" class="s">Dart 22%</text>
 <circle cx="318" cy="170" r="5" fill="#41b883"/>
 <text x="328" y="174" class="s">Vue 15%</text>
 <circle cx="396" cy="170" r="5" fill="#4F5D95"/>
 <text x="406" y="174" class="s">PHP 12%</text>
 <circle cx="474" cy="170" r="5" fill="#f1e05a"/>
 <text x="484" y="174" class="s">JavaScript 4%</text>
-<text x="28" y="208" class="s">On GitHub since 2021 · updated 2026-12-10</text>
+<text x="28" y="208" class="s">On GitHub since 2021 · updated 2026-12-11</text>
 </svg>
