@@ -3,20 +3,20 @@
 <rect x="0.5" y="0.5" width="839" height="229" rx="14" fill="url(#g)" stroke="#3b2a63"/>
 <style>text{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}.n{font-size:30px;font-weight:700;fill:#ffffff}.l{font-size:13px;fill:#ddd6fe}.t{font-size:12px;fill:#ddd6fe;letter-spacing:2px}.s{font-size:12px;fill:#e5e7eb}</style>
 <text x="28" y="36" class="t">GITHUB · TRABAJO PÚBLICO + PRIVADO</text>
-<text x="28" y="84" class="n">6.478</text>
+<text x="28" y="84" class="n">6.483</text>
 <text x="28" y="106" class="l">contribuciones</text>
-<text x="224" y="84" class="n">4.454</text>
+<text x="224" y="84" class="n">4.459</text>
 <text x="224" y="106" class="l">en 2026</text>
 <text x="420" y="84" class="n">115</text>
 <text x="420" y="106" class="l">repositorios · 78 privados</text>
-<text x="616" y="84" class="n">373</text>
+<text x="616" y="84" class="n">375</text>
 <text x="616" y="106" class="l">pull requests</text>
 <clipPath id="c"><rect x="28" y="134" width="784" height="10" rx="5"/></clipPath><g clip-path="url(#c)">
 <rect x="28.0" y="134" width="208.0" height="10" fill="#00ADD8"/>
 <rect x="235.5" y="134" width="184.3" height="10" fill="#00B4AB"/>
 <rect x="419.3" y="134" width="163.7" height="10" fill="#3178c6"/>
 <rect x="582.5" y="134" width="110.3" height="10" fill="#41b883"/>
-<rect x="692.4" y="134" width="92.6" height="10" fill="#4F5D95"/>
+<rect x="692.4" y="134" width="92.5" height="10" fill="#4F5D95"/>
 <rect x="784.4" y="134" width="28.1" height="10" fill="#f1e05a"/>
 </g>
 <circle cx="33" cy="170" r="5" fill="#00ADD8"/>
@@ -31,5 +31,5 @@
 <text x="406" y="174" class="s">PHP 12%</text>
 <circle cx="474" cy="170" r="5" fill="#f1e05a"/>
 <text x="484" y="174" class="s">JavaScript 4%</text>
-<text x="28" y="208" class="s">En GitHub desde 2021 · actualizado 2026-12-22</text>
+<text x="28" y="208" class="s">En GitHub desde 2021 · actualizado 2026-12-23</text>
 </svg>
