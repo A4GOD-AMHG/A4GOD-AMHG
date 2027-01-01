@@ -5,8 +5,8 @@
 <text x="28" y="36" class="t">GITHUB · TRABAJO PÚBLICO + PRIVADO</text>
 <text x="28" y="84" class="n">6.662</text>
 <text x="28" y="106" class="l">contribuciones</text>
-<text x="224" y="84" class="n">4.638</text>
-<text x="224" y="106" class="l">en 2026</text>
+<text x="224" y="84" class="n">0</text>
+<text x="224" y="106" class="l">en 2027</text>
 <text x="420" y="84" class="n">117</text>
 <text x="420" y="106" class="l">repositorios · 80 privados</text>
 <text x="616" y="84" class="n">384</text>
@@ -31,5 +31,5 @@
 <text x="406" y="174" class="s">PHP 11%</text>
 <circle cx="474" cy="170" r="5" fill="#f1e05a"/>
 <text x="484" y="174" class="s">JavaScript 3%</text>
-<text x="28" y="208" class="s">En GitHub desde 2021 · actualizado 2026-12-31</text>
+<text x="28" y="208" class="s">En GitHub desde 2021 · actualizado 2027-01-01</text>
 </svg>
